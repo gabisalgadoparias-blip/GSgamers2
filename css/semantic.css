@@ -1,0 +1,226 @@
+/* 🎮 Estilos generales */
+body {
+  font-family: 'Orbitron', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #0d0d0d;
+  color: #fff;
+}
+
+h1, h2, h3 {
+  font-family: 'Press Start 2P', cursive;
+}
+
+/* ===================== */
+/* 📌 NAVBAR */
+/* ===================== */
+header {
+  background: #111;
+  padding: 1rem;
+}
+
+header nav {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+header nav h1 {
+  margin: 0;
+  font-size: 1.5rem;
+  color: #0ff;
+}
+
+header nav ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: 0;
+  margin: 0;
+}
+
+header nav ul li a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+header nav ul li a:hover {
+  color: #0ff;
+}
+
+/* ===================== */
+/* 📌 SECCIÓN NOTICIAS */
+/* ===================== */
+.seccion-noticias {
+  padding: 2rem;
+}
+
+.lista-noticias {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.tarjeta-noticia {
+  background: #1a1a1a;
+  padding: 1rem;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.imagen-noticia {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+/* ===================== */
+/* 📌 TABLA LANZAMIENTOS */
+/* ===================== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 2rem 0;
+}
+
+table th, table td {
+  border: 1px solid #333;
+  padding: 0.8rem;
+  text-align: center;
+}
+
+table th {
+  background: #0ff;
+  color: #000;
+}
+
+/* ===================== */
+/* 📌 JUEGOS DESTACADOS */
+/* ===================== */
+.seccion-destacados {
+  padding: 2rem;
+}
+
+.lista-destacados {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.tarjeta-destacado {
+  background: #1a1a1a;
+  padding: 1rem;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.imagen-destacado {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+
+/* ===================== */
+/* 📌 FORMULARIO */
+/* ===================== */
+aside {
+  padding: 2rem;
+  background: #111;
+  margin: 2rem 0;
+}
+
+form {
+  display: grid;
+  gap: 1rem;
+  max-width: 500px;
+  margin: auto;
+}
+
+form div {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+form input, form select, form button {
+  padding: 0.7rem;
+  border-radius: 5px;
+  border: none;
+}
+
+form button {
+  background: #0ff;
+  color: #000;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+form button:hover {
+  background: #09c;
+  color: #fff;
+}
+
+/* ===================== */
+/* 📌 FOOTER */
+/* ===================== */
+footer {
+  background: #111;
+  padding: 2rem;
+  text-align: center;
+}
+
+footer nav ul {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  list-style: none;
+  padding: 0;
+}
+
+footer nav ul li a {
+  color: #fff;
+  transition: 0.3s;
+}
+
+footer nav ul li a:hover {
+  color: #0ff;
+}
+
+/* ===================== */
+/* 📱 RESPONSIVE EXTRAS */
+/* ===================== */
+@media (max-width: 768px) {
+  header nav {
+    flex-direction: column;
+  }
+
+  header nav ul {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  table th, table td {
+    font-size: 0.9rem;
+    padding: 0.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  h1 {
+    font-size: 1.2rem;
+  }
+
+  h2 {
+    font-size: 1rem;
+  }
+
+  form {
+    width: 100%;
+  }
+}

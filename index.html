@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Videojuegos</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Fuentes Gamer -->
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Press+Start+2P&display=swap" rel="stylesheet">
+
+  <!-- Estilos CSS Gamer -->
+  <link rel="stylesheet" href="css/semantic.css">
+</head>
+<body>
+
+  <!-- Encabezado -->
+  <header>
+    <nav>
+      <h1>Sitios de Videojuegos</h1>
+      <ul>
+        <li><a href="https://store.steampowered.com/" target="_blank">Steam</a></li>
+        <li><a href="https://www.playstation.com/es-co/" target="_blank">PlayStation</a></li>
+        <li><a href="https://www.xbox.com/es-CO" target="_blank">Xbox</a></li>
+        <li><a href="https://www.nintendo.com/es-co/" target="_blank">Nintendo</a></li>
+      </ul>
+    </nav>
+  </header>
+
+    <!-- Noticias -->
+    <section aria-labelledby="titulo-noticias" class="seccion-noticias">
+      <h2 id="titulo-noticias">Noticias de Videojuegos</h2>
+      <div class="lista-noticias">
+        <article class="tarjeta-noticia">
+          <img src="imagenes/1800.jpg" alt="Noticia Fortnite" class="imagen-noticia">
+          <h3 class="titulo-noticia">Nuevos DLC en Fortnite</h3>
+          <p class="descripcion-noticia">Epic Games anuncia nuevo contenido con skins exclusivas y eventos temporales.</p>
+        </article>
+        <article class="tarjeta-noticia">
+          <img src="imagenes/mine22222.jpg" alt="Noticia Minecraft" class="imagen-noticia">
+          <h3 class="titulo-noticia">Minecraft Education</h3>
+          <p class="descripcion-noticia">Minecraft amplía su uso en la educación con nuevas funciones interactivas.</p>
+        </article>
+        <article class="tarjeta-noticia">
+          <img src="imagenes/104.jpg" alt="Noticia Call of Duty" class="imagen-noticia">
+          <h3 class="titulo-noticia">Nuevo Call of Duty</h3>
+          <p class="descripcion-noticia">Activision revela avances de la próxima entrega con gráficos realistas.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Próximos lanzamientos -->
+    <section aria-labelledby="titulo-lanzamientos">
+      <h2 id="titulo-lanzamientos">Próximos Lanzamientos</h2>
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">Juego</th>
+            <th scope="col">Plataforma</th>
+            <th scope="col">Fecha</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Assassin's Creed: Mirage</td>
+            <td>PC, PS5, Xbox</td>
+            <td>Octubre 2025</td>
+          </tr>
+          <tr>
+            <td>FIFA 26</td>
+            <td>PC, PS5, Xbox, Switch</td>
+            <td>Noviembre 2025</td>
+          </tr>
+          <tr>
+            <td>GTA VI</td>
+            <td>PC, PS5, Xbox</td>
+            <td>Diciembre 2025</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Juegos destacados -->
+    <section aria-labelledby="titulo-destacados" class="seccion-destacados">
+      <h2 id="titulo-destacados">Juegos Destacados</h2>
+      <div class="lista-destacados">
+        <article class="tarjeta-destacado">
+          <img src="imagenes/gta-v-2325961.jpg" alt="GTA V" class="imagen-destacado">
+          <h3 class="titulo-destacado">GTA V</h3>
+          <p class="descripcion-destacado">Explora Los Santos en un enorme mundo abierto lleno de acción y libertad.</p>
+        </article>
+        <article class="tarjeta-destacado">
+          <img src="imagenes/the-legend-of-zelda-hd_mn3p.1200.jpg" alt="The Legend of Zelda" class="imagen-destacado">
+          <h3 class="titulo-destacado">The Legend of Zelda: Breath of the Wild</h3>
+          <p class="descripcion-destacado">Un épico juego de aventuras en un mundo abierto lleno de misterios y templos.</p>
+        </article>
+        <article class="tarjeta-destacado">
+          <img src="imagenes/BWOHC2V6OBFJRDW3NE6WCUKSSA.jpg" alt="Valorant" class="imagen-destacado">
+          <h3 class="titulo-destacado">Valorant</h3>
+          <p class="descripcion-destacado">Shooter táctico 5v5 que mezcla precisión con habilidades únicas de agentes.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- Formulario de compra -->
+  <aside>
+    <h2>Compra tu videojuego</h2>
+    <form onsubmit="alert('✅ Su compra ha sido exitosa'); return true;">
+      <div>
+        <label for="nombre">Nombre completo</label>
+        <input type="text" id="nombre" required>
+      </div>
+      <div>
+        <label for="correo">Correo electrónico</label>
+        <input type="email" id="correo" required>
+      </div>
+      <div>
+        <label for="juego">Juego</label>
+        <select id="juego" required>
+          <option selected disabled value="">Selecciona...</option>
+          <option>GTA V</option>
+          <option>Minecraft</option>
+          <option>FC25</option>
+          <option>Forza Horizon 5</option>
+          <option>NBA 2K25</option>
+          <option>RDR 2</option>
+          <option>Marvel's Spider-Man 2</option>
+          <option>God Of War: Ragnarök</option>
+          <option>The Last of Us Part II</option>
+        </select>
+      </div>
+      <div>
+        <label for="cantidad">Cantidad</label>
+        <input type="number" id="cantidad" min="1" required>
+      </div>
+      <div>
+        <button type="submit">Comprar</button>
+      </div>
+    </form>
+  </aside>
+
+  <!-- Pie de página -->
+  <footer>
+    <p>Síguenos en nuestras redes</p>
+    <nav aria-label="Redes sociales">
+      <ul>
+        <li><a href="https://facebook.com" target="_blank">Facebook</a></li>
+        <li><a href="https://twitter.com" target="_blank">Twitter</a></li>
+        <li><a href="https://instagram.com" target="_blank">Instagram</a></li>
+        <li><a href="https://youtube.com" target="_blank">YouTube</a></li>
+      </ul>
+    </nav>
+    <p>&copy; 2025 <strong>GSgamer</strong> - Todos los derechos reservados</p>
+  </footer>
+
+</body>
+</html>
